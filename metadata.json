@@ -1,0 +1,7 @@
+{
+  "name": "ABC Academy Basket Club",
+  "description": "Professional basketball academy website for ABC Academy in Golf, Senegal, featuring interactive coach tools, health awareness, and registration info.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
